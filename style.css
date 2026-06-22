@@ -1,0 +1,62 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #d4ea66, #3676cf);
+    text-align: center;
+    margin-top: 50px;
+}
+
+/* Container */
+h1 {
+    margin-bottom: 20px;
+}
+
+/* Input + Button */
+input {
+    padding: 10px;
+    width: 250px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    padding: 10px 15px;
+    margin-left: 5px;
+    border: none;
+    background-color: #4CAF50;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover { /* hover allow to move mouse over something without clicking on it*/
+    background-color: #45a049;
+}
+
+/* Fix the list alignment */
+ul {
+    list-style-type: none; 
+    padding: 0;              /* removes left spacing */
+    margin-top: 20px;
+}
+
+/* Task items */
+li {
+    background: white;
+    margin: 10px auto;
+    padding: 10px;
+    width: 300px;
+    border-radius: 5px;
+    display: flex;    /* flex stands for flexbox which means arranging items neatly */           
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Delete button inside task */
+li button {
+    background-color: red;
+}
+
+li button:hover {
+    background-color: darkred;
+}
